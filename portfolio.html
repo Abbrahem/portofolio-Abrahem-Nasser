@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Abrahem Nasser</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>
+                <span class="brand-name">Abrahem Nasser</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-12 text-center" data-aos="fade-up">
+                    <span class="badge bg-gradient mb-3">My Work</span>
+                    <h1 class="display-4 fw-bold text-white mb-3">Portfolio</h1>
+                    <p class="lead text-white-50">Showcasing my best projects and work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-main-section py-5">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="portfolio-filters mb-5" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="row g-4 portfolio-grid">
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-spray-can"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://zt-addiction.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://zt-addiction.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">Web Development</span>
+                            <h4>ZT Addiction - Perfume Website</h4>
+                            <p>Latest e-commerce platform for perfumes with modern design and full functionality</p>
+                            <div class="portfolio-tech-stack">
+                                <span>React</span>
+                                <span>Tailwind</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-tshirt"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://giventoo-eg.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://giventoo-eg.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">E-Commerce</span>
+                            <h4>Giventoo - Clothing Brand</h4>
+                            <p>Professional clothing brand website with SEO optimization and modern interface</p>
+                            <div class="portfolio-tech-stack">
+                                <span>React</span>
+                                <span>Tailwind</span>
+                                <span>Node.js</span>
+                                <span>SEO</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-user-md"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://doctoryomna.netlify.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://doctoryomna.netlify.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">Web Development</span>
+                            <h4>Doctor Yomna - Medical Website</h4>
+                            <p>Professional medical website with clean design and responsive layout</p>
+                            <div class="portfolio-tech-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://areeb-f6ns.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://areeb-f6ns.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">Web Development</span>
+                            <h4>Areeb - Learning Platform</h4>
+                            <p>Dynamic learning website with interactive features (backend available on localhost)</p>
+                            <div class="portfolio-tech-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-shopping-bag"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://twenty-two22.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://twenty-two22.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">E-Commerce</span>
+                            <h4>Twenty Two - Clothing Brand</h4>
+                            <p>Modern clothing brand e-commerce with Firebase integration</p>
+                            <div class="portfolio-tech-stack">
+                                <span>React</span>
+                                <span>Tailwind</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-clinic-medical"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://hakimhospital.com/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://hakimhospital.com/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">Web Development</span>
+                            <h4>Hakim Hospital - Hair Clinic</h4>
+                            <p>Professional hair clinic website with SEO optimization for better visibility</p>
+                            <div class="portfolio-tech-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>SEO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="portfolio-card-modern">
+                        <div class="portfolio-image-modern">
+                            <i class="fas fa-utensils"></i>
+                            <div class="portfolio-overlay-modern">
+                                <a href="https://shawerma-new-d7y5.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-eye"></i></a>
+                                <a href="https://shawerma-new-d7y5.vercel.app/" target="_blank" class="overlay-btn"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content-modern">
+                            <span class="portfolio-tag">Web Development</span>
+                            <h4>Shawerma Restaurant</h4>
+                            <p>Full-featured restaurant website with admin dashboard, order management, and GPS location services</p>
+                            <div class="portfolio-tech-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>GPS API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="cta-card" data-aos="zoom-in">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="text-white mb-3">Like What You See?</h2>
+                        <p class="text-white-50 mb-0">
+                            Let's collaborate on your next project and create something amazing together!
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                        <a href="contact.html" class="btn btn-light btn-lg">
+                            <i class="fas fa-envelope me-2"></i>Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="text-white mb-4">
+                        <i class="fas fa-code me-2"></i>Abrahem Nasser
+                    </h4>
+                    <p class="text-white-50 mb-4">
+                        Full Stack Developer passionate about creating amazing web experiences.
+                    </p>
+                    <div class="social-footer">
+                        <a href="https://github.com/Abbrahem" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://eg.linkedin.com/in/abrahem-elgazaly-a167a9375" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://wa.me/201092175699" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/abrahem_nasser1/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">UI/UX Design</a></li>
+                        <li><a href="services.html">Backend Development</a></li>
+                        <li><a href="services.html">Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-white mb-4">Contact Info</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope me-2"></i>abrahemelgazaly2@gmail.com</li>
+                        <li><i class="fas fa-phone me-2"></i>+20 109 217 5699</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Cairo, Egypt</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2025 Abrahem Nasser. All rights reserved. <i class="fas fa-heart text-danger"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
